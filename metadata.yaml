@@ -1,5 +1,7 @@
 homepage: "https://cookieshift.com"
 documentation: "https://cookieshift.com/docs"
 versions:
+  - sha: a9fa7c2a2d1b4e34fd77a624f25fd9716d51f204
+    changeNotes: Improve gallery description, documentation, and CookieShift branding.
   - sha: 84d2bc7bbf9daca159c31ff7fe225fe9a123cfbb
     changeNotes: Initial CookieShift Consent Mode Community Template (Consent Initialization, Site ID UUID, Consent Mode v2 sync).

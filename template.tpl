@@ -22,7 +22,7 @@ ___INFO___
     "TAG_MANAGEMENT",
     "UTILITY"
   ],
-  "description": "Loads CookieShift CMP and syncs consent categories to Google Consent Mode v2. Install on Consent Initialization – All Pages. Enter your CookieShift Site ID (UUID).",
+  "description": "Integrates CookieShift CMP with Google Consent Mode v2, automatically synchronizing visitor consent preferences with Google tags to support privacy-conscious measurement. Install on Consent Initialization – All Pages with your CookieShift Site ID (UUID).",
   "containerContexts": [
     "WEB"
   ]
